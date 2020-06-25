@@ -1,1 +1,2 @@
-Welcome to the GigPlatRevisit wiki!
+Agendas:
+- [[06.25.2020]]

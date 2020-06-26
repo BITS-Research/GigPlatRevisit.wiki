@@ -1,1 +1,1 @@
-first readover of transcripts + notes
+first readover of transcripts + notes[https://drive.google.com/drive/folders/11bQYKv_oC_N22H0f2rtTlURXuDwdgzuC?usp=sharing](https://drive.google.com/drive/folders/11bQYKv_oC_N22H0f2rtTlURXuDwdgzuC?usp=sharing)

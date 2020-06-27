@@ -1,1 +1,1 @@
-first readover of transcripts + notes[https://drive.google.com/drive/folders/11bQYKv_oC_N22H0f2rtTlURXuDwdgzuC?usp=sharing](https://drive.google.com/drive/folders/11bQYKv_oC_N22H0f2rtTlURXuDwdgzuC?usp=sharing)
+_in-progress_ second draft of analytical memo on focus group transcripts: https://docs.google.com/document/d/18cQoDoJISKrv1pMuGmXTAjOC-0-x_e3XDbQtzl43Dqo/edit?usp=sharing

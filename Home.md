@@ -3,7 +3,7 @@
 
 ### Currently working on:
 BC focus group transcripts in [this folder](https://drive.google.com/drive/u/1/folders/1llqNWrUM2hTmj9Zz5UtxrcaCG3e7oIYb)
-correcting transcripts offline since google drive is acting flimsy
+(correcting transcripts offline since google drive is acting flimsy)
 
 ### Literature Review:
 in [Zotero library](https://www.zotero.org/groups/2528857/gig_workers_project/library) 

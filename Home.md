@@ -2,7 +2,7 @@
 [here](https://docs.google.com/document/d/1ZwvOwlvBo1lsxgWkUaJiBiSBCdv2RTnHpTWKJxuXyvQ/edit?usp=sharing)
 
 ### Currently working on:
-[research protocol](https://docs.google.com/document/d/1W0zPtEXpHeScZSol2DlXxjoB0Y_1Gi4Ly2tlNF10Qcs/edit?usp=sharing)
+[early stages of codebook development](https://docs.google.com/document/d/1qAtQG3RyGmjQ72mua8t0xHJln5LIk1HMclkuoS5UPZc/edit?usp=sharing)
 
 ### Literature Review:
 in [Zotero library](https://www.zotero.org/groups/2528857/gig_workers_project/library) 

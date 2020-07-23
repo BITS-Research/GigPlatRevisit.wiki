@@ -9,3 +9,6 @@ https://docs.google.com/document/d/1g3mSCaHS8GR450mMDR5_K_RXtueTUxZNhAbsO0kV41k/
 
 ### 07/20/2020
 https://docs.google.com/document/d/1ZwvOwlvBo1lsxgWkUaJiBiSBCdv2RTnHpTWKJxuXyvQ/edit?usp=sharing
+
+### 07/23/2020
+https://docs.google.com/document/d/177v7A_K7Ux34ca3fHELhxuGhB1rgnD17_K4V1uBhlIM/edit?usp=sharing

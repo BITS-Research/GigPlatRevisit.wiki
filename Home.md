@@ -1,5 +1,5 @@
 ### Agenda for next meeting:
-[here](https://docs.google.com/document/d/177v7A_K7Ux34ca3fHELhxuGhB1rgnD17_K4V1uBhlIM/edit?usp=sharing)
+[here](https://docs.google.com/document/d/1kI8c1idC6uYg2k14nYncXQJR5O1064CKFq280ClBgNc/edit?usp=sharing)
 
 ### Currently working on:
 [recruitment](https://drive.google.com/drive/u/1/folders/1s_96liiaqra7pkOUMDyECcR52Xxgk0Ca) and 

@@ -12,3 +12,6 @@ https://docs.google.com/document/d/1ZwvOwlvBo1lsxgWkUaJiBiSBCdv2RTnHpTWKJxuXyvQ/
 
 ### 07/23/2020
 https://docs.google.com/document/d/177v7A_K7Ux34ca3fHELhxuGhB1rgnD17_K4V1uBhlIM/edit?usp=sharing
+
+### 07/27/2020
+https://docs.google.com/document/d/1kI8c1idC6uYg2k14nYncXQJR5O1064CKFq280ClBgNc/edit?usp=sharing

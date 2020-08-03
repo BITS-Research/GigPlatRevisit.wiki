@@ -1,8 +1,8 @@
 ### Agenda for next meeting:
-[here](https://docs.google.com/document/d/1kI8c1idC6uYg2k14nYncXQJR5O1064CKFq280ClBgNc/edit?usp=sharing)
+[here](https://docs.google.com/document/d/1DERZjSQfxS6zFVuWGKGpRvp67Jwce-5owbWRgt3BHx8/edit?usp=sharing)
 
 ### Currently working on:
-[recruitment](https://drive.google.com/drive/u/1/folders/1s_96liiaqra7pkOUMDyECcR52Xxgk0Ca) and 
+interviews (in dropbox) and 
 [early stages of codebook development](https://docs.google.com/document/d/1qAtQG3RyGmjQ72mua8t0xHJln5LIk1HMclkuoS5UPZc/edit?usp=sharing)
 
 ### Literature Review:

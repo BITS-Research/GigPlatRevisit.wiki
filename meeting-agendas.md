@@ -18,3 +18,6 @@ https://docs.google.com/document/d/1kI8c1idC6uYg2k14nYncXQJR5O1064CKFq280ClBgNc/
 
 ### 08/03/2020
 https://docs.google.com/document/d/1DERZjSQfxS6zFVuWGKGpRvp67Jwce-5owbWRgt3BHx8/edit?usp=sharing
+
+### 08/07/2020
+https://docs.google.com/document/d/11pEW4MR9AMFwjmVN5cgczW6ewU_5jkmm9sZUDVPMvnY/edit?usp=sharing

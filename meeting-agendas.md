@@ -24,3 +24,6 @@ https://docs.google.com/document/d/11pEW4MR9AMFwjmVN5cgczW6ewU_5jkmm9sZUDVPMvnY/
 
 ### 08/11/2020
 https://docs.google.com/document/d/13aNiryI8puqKxxtIhILK5LxaM1RZKdiXRd3z4jcya3Q/edit?usp=sharing
+
+### 08/16/2020
+https://docs.google.com/document/d/1cfKBpS9CS8p2GMHpgeE_4btjRXZqVRTNvk-N3WvaQxk/edit?usp=sharing

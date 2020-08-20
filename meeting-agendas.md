@@ -30,3 +30,6 @@ https://docs.google.com/document/d/1C3oyM-xj3rDL-aL7P6csBJJdlqSWy4z7WvP2b-_Ebwg/
 
 ### 08/16/2020
 https://docs.google.com/document/d/1cfKBpS9CS8p2GMHpgeE_4btjRXZqVRTNvk-N3WvaQxk/edit?usp=sharing
+
+### 08/21/2020
+https://docs.google.com/document/d/1tLEsbKSZSQm1VXUNDPKf_qZ1jVVMzjm74x7Ari8XIdg/edit?usp=sharing

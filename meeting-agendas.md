@@ -33,3 +33,6 @@ https://docs.google.com/document/d/1cfKBpS9CS8p2GMHpgeE_4btjRXZqVRTNvk-N3WvaQxk/
 
 ### 08/21/2020
 https://docs.google.com/document/d/1tLEsbKSZSQm1VXUNDPKf_qZ1jVVMzjm74x7Ari8XIdg/edit?usp=sharing
+
+### 08/25/2020
+https://docs.google.com/document/d/1-_KKwcfLELuHrO8JkJbU_MZYnG1ydirIhmLhxblbHeg/edit?usp=sharing

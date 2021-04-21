@@ -1,11 +1,9 @@
-### Agenda for next meeting:
-[here](https://docs.google.com/document/d/1kI6t0EvWImZvGxMk0Eqjx4W3iPxJ9GP8kfKrCjH9SYI/edit?usp=sharing)
-
-### Currently working on:
-using [cleaned-up interview transcripts](https://docs.google.com/document/d/1x4cF0MS7jm7udzkQYSnkKnc5MjHKgHc4nd5bpA9Q6pU/edit?usp=sharing) for [memos](https://docs.google.com/document/d/1l8XubG9u-6kOiXNNeSmr2_T6Pn6wAB5auahYBRCD0Ic/edit?usp=sharing)
+### In [Dropbox](https://www.dropbox.com/home/GigPlatRevisit):
+- all files from each [interview](https://www.dropbox.com/home/GigPlatRevisit/interviews)
+- coded interview [excerpts](https://www.dropbox.com/scl/fi/m9vreun79op3dfnhs8s27/codedinterviewexcerpts.docx?dl=0&rlkey=guk73ght3z4pe0yv5rwl0r79j) (first pass)
 
 ### Literature Review:
-in [Zotero library](https://www.zotero.org/groups/2528857/gig_workers_project/library) 
+in [Zotero library](https://www.zotero.org/groups/2528857/gig_workers_project/library); also in dropbox
 
 ### Materials from Previous Study:
 in [Google Drive](https://drive.google.com/drive/folders/11RPDIoHab8V6SZZyITvXGrXx548fX0lc?usp=sharing) 

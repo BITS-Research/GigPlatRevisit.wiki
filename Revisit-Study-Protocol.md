@@ -32,6 +32,10 @@ Each new study that contributes to ongoing research of this population should cr
 
 **Sample Design and Procedures**: Who constitutes the study population, or unit of observation (if there are any factors that disqualify someone from participating what are they and why)? What is the intended sample size and the rationale for the sample size calculation? How will respondents be located, recruited and selected?
 
+> Sample size? Demographics?
+
+> Recruitment: Participants from the Summer 2020 interviews will be contacted for follow-up interviews using personal contact information [email?] saved [from the previous intake survey]]. Individuals who wish to participate will be instructed to directly contact the research team to schedule an interview. Individuals who do not wish to participate may simply decline to respond. 
+
 **Data Collection Method**: How will data be collected, managed, and in particular where will data be stored. 
 
 If conducting interviews you should create an interview table: 

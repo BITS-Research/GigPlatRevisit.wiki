@@ -5,7 +5,7 @@ This is a protocol template for collecting, analyzing, and reporting results fro
 
 There have been two previous studies that have collected human participant data'
 - DoL Sponsored Focus Groups
-- Summer 2021 - PPE / Covid precocity for 
+- Summer 2020 - PPE / Covid precocity for 
 
 Each new study that contributes to ongoing research of this population should create a protocol in advance of collecting any data.
 
@@ -23,7 +23,7 @@ Each new study that contributes to ongoing research of this population should cr
 >In this third phase of research, we aim to build on the previous two iterations to contextualize the impact of the Covid-19 pandemic and two temporary city-wide ordinances (for wage increases and paid sick/safe time) on Seattle gig workers’ experiences and attitudes. Data collected in this study will extend our ability to compare "gig-working conditions" prior to and through the pandemic, and strengthen advocacy around legal protections. We will conduct follow-up interviews with participants from the Summer 2020 study to gather anecdotal evidence on changes in gig workers’ routine experiences, the effectiveness of the temporary ordinances, and subsequent changes in attitudes about gig work and legal protections.
 
 
-**STudy Background**: The description should also include 2-5 paragraphs about the subjects - who makes up the participants, what kinds of tasks do they do, what are characteristics demographically of potential participants, etc 
+**Study Background**: The description should also include 2-5 paragraphs about the subjects - who makes up the participants, what kinds of tasks do they do, what are characteristics demographically of potential participants, etc 
 
 **Units**       
 - A *unit of analysis* is the subject of a case study. In most cases this will be gig workers (as a whole). 
@@ -53,5 +53,9 @@ If building upon previous gig work studies, create a very short profile of each 
 **Plan for Analysis**: In short, how will the study data be analyzed and what are the plans for integration with other studies? Most studies should be designed so that they are coherent as a standalone case. Between case comparisons can be describe in later revisions to the protocol if they are not immediately clear. 
 
 **Data Management**: Record what data will be stored where, by whom, and who should have access. For most documentation the Github repository for the case will be the most convenient option for all research team members. For data that contain personally identifiable information there should be an encrypted option (e.g. our research team's Dropbox). A link for shared access should be added to the github repository (or shared via email with team members). 
+> -- Non-sensitive materials (e.g. research protocol, interview guides, and memos) are centralized in the Github repository via links to Google docs [set to UW access..]
+
+> -- Sensitive materials (intake survey with participant contact info, interview recordings/transcripts) are stored in the team Dropbox
+
 
 **Schedule of completion**: The section should record a date to begin and end data collection, analysis, and writing up of results. It is important to try to establish a loose timeline so different team members can track progress and plan when they might propose or start a new case. Please try to note external events that might drive analysis (e.g. a deadline for a special issue of a journal). Ideally the schedule of completion can be translated into issues / milestones that are linked to the github repository, but that can happen as the case is up and running.  

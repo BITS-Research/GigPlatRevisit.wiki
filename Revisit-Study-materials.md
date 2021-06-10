@@ -7,7 +7,4 @@
 -- [Zotero](https://www.zotero.org/groups/2926325/gigworklit/library)
 
 
-
-Recruitment:
-
--- intake survey [draft](https://docs.google.com/document/d/1zQUDDO9EoOhGFgBEYNlfNcQ4pGTK2OLRpkC2jVBhAMs/edit) 
+-- [[Revisit study recruitment]]

@@ -2,7 +2,7 @@
 
 Recruitment:
 
--- follow-up email & consent form
+-- follow-up email & consent form / scheduling
 
 -- participant codes [[interview table]](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0)
 

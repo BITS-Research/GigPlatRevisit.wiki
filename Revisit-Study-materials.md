@@ -12,6 +12,9 @@
 -- [[Revisit study recruitment]]
 
 #### Interview materials:
+
+-- [informed consent statement](https://www.dropbox.com/home/GigPlatRevisit?preview=GigPlat-Consent-06152021.docx)
+
 -- working [interview guide](https://docs.google.com/document/d/1lNb2iS7vkj_62Qa2a0ptJYa5NBTSgJPPLmj8ZqtyrqQ/edit)
 
 -- [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0)

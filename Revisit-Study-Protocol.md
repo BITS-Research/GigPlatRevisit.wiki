@@ -36,7 +36,7 @@ Each new study that contributes to ongoing research of this population should cr
 > * “on-demand” platforms which control hiring, dispatch, payment, and surveillance of workers (e.g. ride-hail and delivery services)
 > * “marketplace” platforms, which “hire” workers to the platform to virtually connect with temporary employers or tasks (e.g. Upwork, Care.com)
 
-> In past focus groups and interviews, participants reported being paid per task, setting their own schedules, and a lack of company-provided benefits, which fit the working definitions described above. The most common types of work described include: ride-hail driving (Uber, Lyft), food delivery (Doordash, Postmates), and shopping/delivery services (Amazon Flex). Participants reported differing reliances on income from gig work- for some, it’s their primary source of income, and some use it to supplement income from a full-time job.
+> In past focus groups and interviews, participants reported being paid per task, setting their own schedules, and a lack of company-provided benefits, which fit the working definitions described above. The most common types of work described include: ride-hail driving (Uber, Lyft), food delivery (Doordash, Postmates), and shopping/delivery services (Amazon Flex). Participants reported differing reliances on income from gig work- for some, it’s their primary source of income, and some use it to supplement income from a full-time job (specific % TBA).
 
 
 **Units**       

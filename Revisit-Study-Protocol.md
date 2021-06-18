@@ -79,5 +79,5 @@ If building upon previous gig work studies, create a very short profile of each 
 **Schedule of completion**: The section should record a date to begin and end data collection, analysis, and writing up of results. It is important to try to establish a loose timeline so different team members can track progress and plan when they might propose or start a new case. Please try to note external events that might drive analysis (e.g. a deadline for a special issue of a journal). Ideally the schedule of completion can be translated into issues / milestones that are linked to the github repository, but that can happen as the case is up and running.  
 
 > * 6.14 begin recruitment
-> * [tbd] begin interviews
+> * 6.18 begin interviews
 > * 7.19 [tentative] finish interviews

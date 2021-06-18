@@ -58,11 +58,13 @@ If conducting interviews you should create an interview table:
 
 - **Interview Table**: The interview table should be an updated list of potential participants, how and when they were recruited (status), where interview was conducted, length of an interview, format of interview, a link to background materials that were used to prepare for interview, link to transcript, etc. It is likely easier to keep this in a google doc - so if this is the case please just provide a link and description of the attributes that are collected for each interviewee. (see example from Bleich and Pekannen, 2015) 
 
-> [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0)
+> [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0) which includes participant profiles
 
 **Participant Codes**: Each participant should receive a code that should be used to label files and references to a person (so as to provide some level of privacy). In advance of collecting any data you should: 
 1. Create a new code for a new study, and record that code in your protocol (here); and,
-2. Update a documentation or spreadsheet when enrolling existing participants in a new study.  
+2. Update a documentation or spreadsheet when enrolling existing participants in a new study.
+
+> For continuity, we are using the same codes created in 2020 (interview order_interview date). Follow-up interview recordings and transcripts will be stored in a sub-folder with the 2020 materials in Dropbox.
 
 **Participant Profile**: 
 If building upon previous gig work studies, create a very short profile of each participant - this should include things like what platform they worked on, how they responded to previous questions, etc. 
@@ -73,7 +75,7 @@ If building upon previous gig work studies, create a very short profile of each 
 **Data Management**: Record what data will be stored where, by whom, and who should have access. For most documentation the Github repository for the case will be the most convenient option for all research team members. For data that contain personally identifiable information there should be an encrypted option (e.g. our research team's Dropbox). A link for shared access should be added to the github repository (or shared via email with team members). 
 > -- Non-sensitive materials (research protocol, recruitment materials, interview guides, memos) are centralized in the Github repository via links to Google docs [set to closed access between researchers]
 
-> -- Sensitive materials (intake survey with participant contact info, interview recordings/transcripts) are stored in the team Dropbox
+> -- Sensitive materials (intake survey with participant contact info, interview recordings/transcripts) are stored in the team [Dropbox](https://www.dropbox.com/home/GigPlatRevisit)
 
 
 **Schedule of completion**: The section should record a date to begin and end data collection, analysis, and writing up of results. It is important to try to establish a loose timeline so different team members can track progress and plan when they might propose or start a new case. Please try to note external events that might drive analysis (e.g. a deadline for a special issue of a journal). Ideally the schedule of completion can be translated into issues / milestones that are linked to the github repository, but that can happen as the case is up and running.  

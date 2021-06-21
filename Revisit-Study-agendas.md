@@ -1,3 +1,33 @@
+**06.21.2021**
+
+Recruitment:
+
+-- re-send email to 2020 cohort?
+
+-- recruiting 2019 cohort:
+* [dropbox intake survey](https://www.dropbox.com/home/GigPlatRevisit/Participant?preview=GigPlat+--+Intake+Survey_September+22%2C+2020_15.12.csv)
+* [Google docs intake survey](https://docs.google.com/spreadsheets/d/1W0j47QUtvHtJAQQ5avCyr9dst_d2R8aqqY9qO9Nuuhs/edit#gid=1203209904)
+
+-- participant w/ phone preference
+
+Transcripts/analysis:
+
+-- creating transcript for last week's interview
+
+-- focus group transcripts 
+
+-- codebook -> Claire's [first pass](https://docs.google.com/document/d/1y2hANl2f00dvQA0h2kAoxmU8DVdEcR99kiSLx5W4lLw/edit) & [analytical memo](https://docs.google.com/document/d/18cQoDoJISKrv1pMuGmXTAjOC-0-x_e3XDbQtzl43Dqo/edit)
+
+Other:
+
+-- Seattle's [resolution center](https://www.seattletimes.com/seattle-news/transportation/seattle-teamsters-affiliated-group-to-launch-resolution-center-for-deactivated-uber-lyft-drivers/)
+
+-- JELIS paper
+
+-- logging hours in Workday?
+
+***
+
 **06.14.2021**
 
 Recruitment:

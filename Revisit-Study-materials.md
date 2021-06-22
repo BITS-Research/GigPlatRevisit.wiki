@@ -19,5 +19,5 @@
 
 -- working [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0) (Google Drive)
 
--- interview table w/PII in [Dropbox](https://www.dropbox.com/s/73ze76q30dga61e/Gigplat%20revisit_scheduled%20interviews.csv?dl=0)
+-- working interview table w/PII in [Dropbox](https://www.dropbox.com/s/73ze76q30dga61e/Gigplat%20revisit_scheduled%20interviews.csv?dl=0) [adding to this as interviews are scheduled/completed]
 

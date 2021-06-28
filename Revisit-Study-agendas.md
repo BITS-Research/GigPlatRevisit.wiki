@@ -1,3 +1,19 @@
+**06.28.2021**
+
+-- recruitment for 2019 cohort
+
+-- contacting OLS & Drivers Union re: Drivers Resolution Center
+
+-- [UC Berkeley/New School TNC driver compensation report](https://irle.berkeley.edu/files/2020/07/Parrott-Reich-Seattle-Report_July-2020.pdf)
+
+-- [TNC data reporting requirements](https://www.seattle.gov/business-regulations/taxis-for-hires-and-tncs/transportation-network-companies/tnc-companies#datareporting)
+
+-- [For-hire driver collective bargaining ordinance](https://www.seattle.gov/business-regulations/taxis-for-hires-and-tncs/for-hire-driver-collective-bargaining) & [lawsuit](https://news.seattle.gov/2020/04/10/city-u-s-chamber-of-commerce-rasier-llc-agree-to-dismiss-collective-negotiations-ordinance-lawsuit/)
+
+-- Workday timesheet 
+
+***
+
 **06.21.2021**
 
 Recruitment:

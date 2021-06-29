@@ -21,3 +21,4 @@
 
 -- working interview table w/PII in [Dropbox](https://www.dropbox.com/s/73ze76q30dga61e/Gigplat%20revisit_scheduled%20interviews.csv?dl=0) [adding to this as interviews are scheduled/completed]
 
+- [Table](https://docs.google.com/spreadsheets/d/1OheA-O8jAGZh-qIEFKzIEdQvO_awRzxWFPShjUGvgog/edit#gid=0) of 3rd party apps used for gig work 

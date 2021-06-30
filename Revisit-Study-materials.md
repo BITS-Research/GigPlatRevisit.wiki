@@ -17,7 +17,7 @@
 
 -- working [interview guide](https://docs.google.com/document/d/1lNb2iS7vkj_62Qa2a0ptJYa5NBTSgJPPLmj8ZqtyrqQ/edit)
 
--- working [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0) (Google Drive)
+-- working [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=1335178415) (Google Drive)
 
 -- working interview table w/PII in [Dropbox](https://www.dropbox.com/scl/fi/whrzsl5bo5g2o8o5nx3om/2021-Gigplat-revisit_scheduled-interviews.xlsx?dl=0&rlkey=num7faz9rehw19aons5qdew21) [adding to this as interviews are scheduled/completed]
 

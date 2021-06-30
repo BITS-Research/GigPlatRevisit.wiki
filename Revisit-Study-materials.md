@@ -19,6 +19,6 @@
 
 -- working [interview table](https://docs.google.com/spreadsheets/d/1X3e-gXOLsxSmOVDB0EqVpkrLEfL3vbBgRvqTFuhQSXU/edit#gid=0) (Google Drive)
 
--- working interview table w/PII in [Dropbox](https://www.dropbox.com/s/73ze76q30dga61e/Gigplat%20revisit_scheduled%20interviews.csv?dl=0) [adding to this as interviews are scheduled/completed]
+-- working interview table w/PII in [Dropbox](https://www.dropbox.com/scl/fi/whrzsl5bo5g2o8o5nx3om/2021-Gigplat-revisit_scheduled-interviews.xlsx?dl=0&rlkey=num7faz9rehw19aons5qdew21) [adding to this as interviews are scheduled/completed]
 
 - [Table](https://docs.google.com/spreadsheets/d/1OheA-O8jAGZh-qIEFKzIEdQvO_awRzxWFPShjUGvgog/edit#gid=0) of 3rd party apps used for gig work 

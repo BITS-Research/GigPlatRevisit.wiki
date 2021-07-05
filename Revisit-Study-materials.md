@@ -3,11 +3,14 @@
 -- [Zotero](https://www.zotero.org/groups/2926325/gigworklit/library)
 
 
--- [memo](https://docs.google.com/document/d/1uSVghIfIbrXhFcXhHh9W0OX8PW3CR7jQfpfRYWzwEF4/edit#heading=h.ozmmib58f6lq)
+#### Memos:
+-- [4.26 memo](https://docs.google.com/document/d/1uSVghIfIbrXhFcXhHh9W0OX8PW3CR7jQfpfRYWzwEF4/edit#heading=h.ozmmib58f6lq) precarity, policy, changes through Covid
 
 -- [DRC memo](https://docs.google.com/document/d/18XCitkDBlGi5_z7ZSzEudlLmQKGdRx1uih13Vq36S3w/edit)
 
+-- [algorithmic management/flexibility](https://docs.google.com/document/d/1jpCwXKW36CcuYziNUsygG27MXgvtRJmCJzSBu5k1GKI/edit)
 
+-- [7.1.21](https://docs.google.com/document/d/1fUZn1DBCyL_x_hkD_VaEznAYVjZ4O57csaiSu05XPSs/edit)
 
 #### Recruitment:
 -- [[Revisit study recruitment]]

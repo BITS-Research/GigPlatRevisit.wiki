@@ -1,3 +1,15 @@
+**07.12.2021**
+
+-- interview update
+
+-- plan for analysis [recent interviews, 2020 interviews, focus groups]
+
+-- DRC?
+
+-- Labor, Work, Action
+
+***
+
 **06.28.2021**
 
 -- recruitment for 2019 cohort

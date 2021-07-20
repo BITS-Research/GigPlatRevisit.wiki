@@ -10,7 +10,9 @@
 
 -- [algorithmic management/flexibility](https://docs.google.com/document/d/1jpCwXKW36CcuYziNUsygG27MXgvtRJmCJzSBu5k1GKI/edit)
 
--- [7.1.21](https://docs.google.com/document/d/1fUZn1DBCyL_x_hkD_VaEznAYVjZ4O57csaiSu05XPSs/edit)
+-- [07.01.21](https://docs.google.com/document/d/1fUZn1DBCyL_x_hkD_VaEznAYVjZ4O57csaiSu05XPSs/edit)
+
+-- [07.20.21 abstract ex. & notes](https://docs.google.com/document/d/1gNBeU_CTCCWBCmCoFDjHSfiTTjXJ8YScvo1xXq7dPCE/edit)
 
 #### Recruitment:
 -- [[Revisit study recruitment]]

@@ -4,7 +4,7 @@
 
 
 #### Memos:
--- [4.26 memo](https://docs.google.com/document/d/1uSVghIfIbrXhFcXhHh9W0OX8PW3CR7jQfpfRYWzwEF4/edit#heading=h.ozmmib58f6lq) precarity, policy, changes through Covid
+-- [04.26.21 memo](https://docs.google.com/document/d/1uSVghIfIbrXhFcXhHh9W0OX8PW3CR7jQfpfRYWzwEF4/edit#heading=h.ozmmib58f6lq) precarity, policy, changes through Covid
 
 -- [DRC memo](https://docs.google.com/document/d/18XCitkDBlGi5_z7ZSzEudlLmQKGdRx1uih13Vq36S3w/edit)
 

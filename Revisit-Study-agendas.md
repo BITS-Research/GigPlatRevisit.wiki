@@ -2,7 +2,7 @@
 
 -- interview update
 
--- prospective abstracts [scoping?]
+-- [prospective abstracts](https://docs.google.com/document/d/1gNBeU_CTCCWBCmCoFDjHSfiTTjXJ8YScvo1xXq7dPCE/edit#) [scoping, situating]
 
 -- plan for analysis [2021 interviews, 2020 interviews, focus groups]
 

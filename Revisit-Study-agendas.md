@@ -1,4 +1,12 @@
+***07.20.2021****
 
+-- interview update
+
+-- prospective abstracts [scoping?]
+
+-- plan for analysis [2021 interviews, 2020 interviews, focus groups]
+
+-- DRC?
 
 ***
 

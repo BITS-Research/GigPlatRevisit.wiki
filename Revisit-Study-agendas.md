@@ -1,3 +1,13 @@
+**07.26.2021**
+
+-- ["ReadMe"](https://docs.google.com/document/d/1YLGYeNfLRYr5TwZzjHIWt8iCvKh4dpjynvzLaxxgwYw/edit) [& Qs]
+
+-- analysis next steps
+
+-- GTM/reflexive TA Qs
+
+***
+
 **07.20.2021**
 
 -- interview update

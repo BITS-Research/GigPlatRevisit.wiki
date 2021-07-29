@@ -1,3 +1,6 @@
+**07.29.2021**
+- [[Trial Coding]] - some notes on how to get started with analysis
+
 **07.26.2021**
 
 -- ["ReadMe"](https://docs.google.com/document/d/1YLGYeNfLRYr5TwZzjHIWt8iCvKh4dpjynvzLaxxgwYw/edit) [& Qs]

@@ -1,3 +1,7 @@
+**08.05.2021**
+
+-- Trial coding check-in: [working codebook notes](https://docs.google.com/document/d/1e6vW0J9NL8VnziMIhg2MV65rWaj-Mm_stgSeDlf3ac0/edit)
+
 **07.29.2021**
 - [[Trial Coding]] - some notes on how to get started with analysis
 

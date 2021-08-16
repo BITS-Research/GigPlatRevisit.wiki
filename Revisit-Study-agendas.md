@@ -1,3 +1,11 @@
+**08.16.2021**
+
+-- [Paper skeleton](https://docs.google.com/document/d/15xtqF8jH1TRcpvwVyXLXDNGN-x8Lc6s-bejueYx_pYM/edit)
+
+-- [Draft Qs for mtg with Will Pittz](https://docs.google.com/document/d/1U9XDXOT6liyCKS4r5-xOUxw4TjoOsmJTiaTklodpkLk/edit)
+
+-- [Why Seattle, other deactivation ordinances, local/longitudinal value memo](https://docs.google.com/document/d/1rp8x66FcVJDAkON4b2ZQUH1jsdiTE4s16H6bZ4D_E-E/edit)
+
 **08.05.2021**
 
 -- Trial coding check-in: [working codebook notes](https://docs.google.com/document/d/1e6vW0J9NL8VnziMIhg2MV65rWaj-Mm_stgSeDlf3ac0/edit)

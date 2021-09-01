@@ -1,3 +1,11 @@
+**09.01.2021**
+
+-- DRC [prospectus](https://docs.google.com/document/d/1BYkp1vYl_NjNGKFvl_w1wLjq8wFcN54F1hdE22_0bkM/edit)
+
+-- [paper skeleton](https://docs.google.com/document/d/15xtqF8jH1TRcpvwVyXLXDNGN-x8Lc6s-bejueYx_pYM/edit) next steps [lit review, 2nd pass at coding?]
+
+-- next year/quarter
+
 **08.16.2021**
 
 -- [Paper skeleton](https://docs.google.com/document/d/15xtqF8jH1TRcpvwVyXLXDNGN-x8Lc6s-bejueYx_pYM/edit)

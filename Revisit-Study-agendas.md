@@ -4,7 +4,7 @@
 
 - [paper skeleton](https://docs.google.com/document/d/15xtqF8jH1TRcpvwVyXLXDNGN-x8Lc6s-bejueYx_pYM/edit): approach section Qs, 2nd pass coding thoughts
 
-- [DRC prospectus] 
+- [DRC prospectus](https://docs.google.com/document/d/18XCitkDBlGi5_z7ZSzEudlLmQKGdRx1uih13Vq36S3w/edit)  
 
 - [Uber's Covid study](https://www.uber.com/newsroom/working-with-uber-during-covid/) + [full report](https://www.platformsworkreport.com/)
 

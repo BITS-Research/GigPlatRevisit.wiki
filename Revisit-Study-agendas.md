@@ -1,12 +1,12 @@
 **09.07.2021**
 
--- [paper outline](https://docs.google.com/document/d/1qwjYTA2SXh6Rt3P-MouNfIxrwctWIprpptts7hFQTX8/edit)
+- [paper outline](https://docs.google.com/document/d/1qwjYTA2SXh6Rt3P-MouNfIxrwctWIprpptts7hFQTX8/edit)
 
--- [paper skeleton](https://docs.google.com/document/d/15xtqF8jH1TRcpvwVyXLXDNGN-x8Lc6s-bejueYx_pYM/edit): approach section Qs, 2nd pass coding thoughts
+- [paper skeleton](https://docs.google.com/document/d/15xtqF8jH1TRcpvwVyXLXDNGN-x8Lc6s-bejueYx_pYM/edit): approach section Qs, 2nd pass coding thoughts
 
--- DRC prospectus
+- [DRC prospectus] 
 
--- [Uber's Covid study](https://www.uber.com/newsroom/working-with-uber-during-covid/) + [full report](https://www.platformsworkreport.com/)
+- [Uber's Covid study](https://www.uber.com/newsroom/working-with-uber-during-covid/) + [full report](https://www.platformsworkreport.com/)
 
 **09.01.2021**
 

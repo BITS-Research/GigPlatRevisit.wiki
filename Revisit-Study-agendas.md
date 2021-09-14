@@ -5,6 +5,8 @@
 -- [data work memo](https://docs.google.com/document/d/1Rc9IGDkIaCc66MGa5dAYVFfAsTV4GxhwmGng9V-QynE/edit)
 
 -- pre-registration?
+- - Started a draft here: https://osf.io/registries/drafts/613a520812ea9101bb2bb185/metadata?view_only= 
+- - You can see an example from another similar qualitative study here: https://osf.io/aby9m 
 
 -- iConference student symposium 
 

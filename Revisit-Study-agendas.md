@@ -1,3 +1,13 @@
+**09.14.2021**
+
+-- analysis check-in
+
+-- [data work memo](https://docs.google.com/document/d/1Rc9IGDkIaCc66MGa5dAYVFfAsTV4GxhwmGng9V-QynE/edit)
+
+-- pre-registration?
+
+-- iConference student symposium 
+
 **09.07.2021**
 
 - [paper outline](https://docs.google.com/document/d/1qwjYTA2SXh6Rt3P-MouNfIxrwctWIprpptts7hFQTX8/edit)

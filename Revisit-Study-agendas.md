@@ -8,6 +8,8 @@
 
 -- iConference student symposium 
 
+-- [Cornell, Workers Justice Project study](https://img1.wsimg.com/blobby/go/6c0bc951-f473-4720-be3e-797bd8c26b8e/091321_Full%20Los%20Deliveristas%20Unidos%20-%20Industry.pdf)
+
 **09.07.2021**
 
 - [paper outline](https://docs.google.com/document/d/1qwjYTA2SXh6Rt3P-MouNfIxrwctWIprpptts7hFQTX8/edit)

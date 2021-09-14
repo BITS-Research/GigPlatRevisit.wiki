@@ -14,7 +14,9 @@
 
 -- [07.20.21 abstract ex. & notes](https://docs.google.com/document/d/1gNBeU_CTCCWBCmCoFDjHSfiTTjXJ8YScvo1xXq7dPCE/edit)
 
--- [Why Seattle, other deactivation initiatives, local/longitudinal value](https://docs.google.com/document/d/1rp8x66FcVJDAkON4b2ZQUH1jsdiTE4s16H6bZ4D_E-E/edit)
+-- [why Seattle, other deactivation initiatives, local/longitudinal value](https://docs.google.com/document/d/1rp8x66FcVJDAkON4b2ZQUH1jsdiTE4s16H6bZ4D_E-E/edit)
+
+-- [data work, governance, value](https://docs.google.com/document/d/1Rc9IGDkIaCc66MGa5dAYVFfAsTV4GxhwmGng9V-QynE/edit)
 
 #### Recruitment:
 -- [[Revisit study recruitment]]

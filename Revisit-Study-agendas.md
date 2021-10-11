@@ -1,3 +1,11 @@
+**10.11.2021**
+
+- pre-registration 
+
+- NVivo access -> Capstone 
+
+- DRC?
+
 **10.04.2021**
 
 -- DRC next steps

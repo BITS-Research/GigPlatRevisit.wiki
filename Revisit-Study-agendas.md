@@ -1,3 +1,16 @@
+**10.20.2021**
+
+- paper-writing//analysis [venue, ...]
+
+- UW Scholars Studio
+
+- 2 articles of interest: [relationship](https://points.datasociety.net/shifting-gears-42ae36d31087) between platform companies & policy-makers (Katie Wells et al) ; Carnegie Mellon [environmental](https://pubs.acs.org/doi/full/10.1021/acs.est.1c01641#) impact study
+
+- DRC
+
+- Data Curation R/G
+
+
 **10.11.2021**
 
 - pre-registration 

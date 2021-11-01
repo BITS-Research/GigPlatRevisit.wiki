@@ -1,3 +1,13 @@
+**01.01.2021**
+
+Plan A: DRC IRB
+
+Plan B: 
+- publication venue 
+
+- [StreetLight Data](https://www.streetlightdata.com/) // [Argyle](https://argyle.com/about)
+
+
 **10.20.2021**
 
 - paper-writing//analysis [venue, ...]

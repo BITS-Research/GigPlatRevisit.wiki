@@ -1,3 +1,11 @@
+**11.09.2021**
+
+- DRC -- protocol [draft](https://docs.google.com/document/d/1jCOcSwUp_OwEiczBUz7KyeOukZDv83QTBIqc0obXSeA/edit)
+
+- [Muckrock](https://www.muckrock.com/) & public records requests
+
+quick updates: independent study; capstone
+
 **01.01.2021**
 
 Plan A: DRC IRB

@@ -1,3 +1,12 @@
+**11.16.2021**
+
+- Finalizing Qs for Will -- see draft [here](https://docs.google.com/document/d/1_PkvKhAl4w0C6CtGaAngLoswQu49Y_XQfv3vuAfYAZI/edit) ...
+
+- ... & more DRC : budget extension, possible OLS contacts, data-sharing in the arbitration process / with the city
+
+- v quick check-in re [independent study](https://docs.google.com/document/d/1hmIXIvNYXJauAwCujaBeRyqYZIhUFkdWKu8soQJ3j_c/edit)
+
+
 **11.09.2021**
 
 - DRC -- protocol [draft](https://docs.google.com/document/d/1jCOcSwUp_OwEiczBUz7KyeOukZDv83QTBIqc0obXSeA/edit)

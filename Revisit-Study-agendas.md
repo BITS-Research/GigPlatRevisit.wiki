@@ -2,7 +2,7 @@
 
 - Finalizing Qs for Will -- see draft [here](https://docs.google.com/document/d/1_PkvKhAl4w0C6CtGaAngLoswQu49Y_XQfv3vuAfYAZI/edit) ...
 
-- ... & more DRC : budget extension, possible OLS contacts, data-sharing in the arbitration process / with the city
+- ... & more DRC : budget extension, [possible OLS contacts](https://www.seattle.gov/Documents/Departments/FinanceDepartment/21proposedbudget/OLS.pdf), data-sharing in the arbitration process / with the city
 
 - v quick check-in re [independent study](https://docs.google.com/document/d/1hmIXIvNYXJauAwCujaBeRyqYZIhUFkdWKu8soQJ3j_c/edit)
 

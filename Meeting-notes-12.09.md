@@ -21,6 +21,8 @@
     
     * "solipsism of gamified labor" 
 
+    [This shift bw essential and expendable extends material precarity into immaterial territory [?]]
+
 
 **RQ2: How have experiences of precarity (in the Seattle area, through the pandemic, accounting for differences between platforms and precarity types) influenced attitudes towards formal and informal labor protections?**
 

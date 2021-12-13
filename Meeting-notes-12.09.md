@@ -6,7 +6,7 @@
 * before & early on in the pandemic, participants respond to material gain 
     * as time goes on, they begin think about it immaterially, >>>> the self-realization of expendability coming from/prompted by the essentialist rhetoric `"essential rhetoric , expendable roles"`
 * feelings of expendability, then confronted with this idea of essential 
-* with performative care (companies & health supplies, large tips) (the expectation you have to keep working)
+* ...contrasted with performative care (companies & health supplies, large tips) (the expectation you have to keep working)
 
 * expendability -- comes from the senses of competition 
 

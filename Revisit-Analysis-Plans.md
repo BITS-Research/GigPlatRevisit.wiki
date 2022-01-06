@@ -9,3 +9,6 @@ October 2021
 
 December 2021
 - [[Meeting notes 12.09]]
+
+January 2022
+- (unwieldy) [memo](https://docs.google.com/document/d/1BpuF3xn0TIuiiUWNaKlxSvFv-zX7ZngYMGSKtUNWSEs/edit#) from analysis step 01

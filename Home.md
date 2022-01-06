@@ -17,4 +17,4 @@ in [Google Drive](https://drive.google.com/drive/folders/11RPDIoHab8V6SZZyITvXGr
 
 [[Revisit Analysis Plans]]
 
-[Gigplat 101](https://docs.google.com/document/d/1LtP6QmvcNCAwpHxOm8iSmR8Bf2RoTg0TAeV1SVOXszg/edit)
+[GigPlat 101](https://docs.google.com/document/d/1LtP6QmvcNCAwpHxOm8iSmR8Bf2RoTg0TAeV1SVOXszg/edit)

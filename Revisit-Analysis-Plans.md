@@ -11,9 +11,10 @@ December 2021
 - [[Meeting notes 12.09]]
 
 January 2022
-- (unwieldy) [memo](https://docs.google.com/document/d/1BpuF3xn0TIuiiUWNaKlxSvFv-zX7ZngYMGSKtUNWSEs/edit#) from analysis step 01
+- Lindsey's (unwieldy) [thoughts](https://docs.google.com/document/d/1BpuF3xn0TIuiiUWNaKlxSvFv-zX7ZngYMGSKtUNWSEs/edit#) from analysis step 01
 - Nic's thoughts on the precarity paper's contribution: 
     > Everything is exacerbated … What should we understand about this exacerbation that is important for ongoing and recovery ?? … 
     One is scale of people doing the work means more people will be harmed
     Two is that as algorithmic management takes over more of the decentralized workforce models of 21st century - we have to understand patterns of exploitation and precarity
     Three - are harms just worse, or are they different in kind? (e.g. algorithmic management is also adaptable management - it can exploit the precocity of workers through its ability to very quickly and very specifically change operating procedures)
+- Lindsey's [memo](https://docs.google.com/document/d/1c5ZygYKDwrjBYTvgCq__1ubtfWTf9mEOhiA3tkASTSg/edit#) re: step 02 

@@ -6,6 +6,7 @@ July 2021
 
 October 2021
 - [working codebook](https://docs.google.com/document/d/1I8uSzV4uk90PNctpqRAEe6eGahrvAiDpovZGA8Mb1QM/edit)
+- [OSF pre-registration](https://osf.io/w5z6u)
 
 December 2021
 - [[Meeting notes 12.09]]

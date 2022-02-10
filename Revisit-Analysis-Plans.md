@@ -19,3 +19,6 @@ January 2022
     Two is that as algorithmic management takes over more of the decentralized workforce models of 21st century - we have to understand patterns of exploitation and precarity
     Three - are harms just worse, or are they different in kind? (e.g. algorithmic management is also adaptable management - it can exploit the precocity of workers through its ability to very quickly and very specifically change operating procedures)
 - Lindsey's [memo](https://docs.google.com/document/d/1c5ZygYKDwrjBYTvgCq__1ubtfWTf9mEOhiA3tkASTSg/edit#) re: step 02 
+
+February 2022
+- [abstract](https://docs.google.com/document/d/11uPNZvNgWwEoo2RjDsIRT5OArk6iY56I-fQPHzv60t0/edit) drafting

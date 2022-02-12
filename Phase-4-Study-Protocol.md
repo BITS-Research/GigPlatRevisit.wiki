@@ -5,7 +5,7 @@ This is a protocol template for collecting, analyzing, and reporting results fro
 There have been three previous studies that have collected human participant data:
 - DoL Sponsored Focus Groups
 - Summer 2020 interviews
-- Summer 2021 interviews
+- Summer 2021 interviews -> [[Revisit Study Protocol]]
 
 Each new study that contributes to ongoing research of this population should create a protocol in advance of collecting any data.
 
@@ -13,20 +13,20 @@ Each new study that contributes to ongoing research of this population should cr
 **Title** : Title of the study 
 
 **Researcher Roles & Responsibilities**: What tasks will be carried out (interviews, survey, etc)? Who is responsible for what tasks in carrying out this protocol? 
-> UPDATE
-
-> [[From last year](https://docs.google.com/document/d/1W0zPtEXpHeScZSol2DlXxjoB0Y_1Gi4Ly2tlNF10Qcs/edit): Nic is the PI, and has managed this project from its start in 2019; he has also managed the project’s shift to be accommodating of the COVID-19 pandemic. Kyle, Maggie, and [other folks; check drive] were involved in data collection and analysis for the pre-pandemic focus groups. In Summer 2020, Claire picked up where these folks left off, and conducted mid-pandemic data collection and analysis through individual interviews with both re-recruited focus group participants and newly recruited participants.] As of Spring/Summer 2021, Lindsey is coordinating another round of data collection through follow-up interviews with the cohort of Summer 2020 participants. 
+> Nic is the PI, and has managed this project from its start. Nic and Lindsey are developing new sampling procedures and phase objectives based on previous analysis and background research. Lindsey is revising questionnaires and updating the protocol with Sebastian. Sebastian is coordinating interview scheduling and will assist Nic and Lindsey in data collection.
+>
+> Kyle, Maggie, and [other folks; check drive] were involved in data collection and analysis for the pre-pandemic focus groups. In Summer 2020, Claire picked up where these folks left off, and conducted mid-pandemic data collection and analysis through individual interviews with both re-recruited focus group participants and newly recruited participants.] Lindsey coordinated another round of data collection in Spring/Summer 2021 through follow-up interviews with interview and focus group participants.
 
 **Study Objective**: The description of the study should include 1-3 paragraphs of narrative that provides background information about the logic of the study (e.g. this is building upon previous work, this is a new study, and for what reason is the study necessary, etc?) 
-> UPDATE
-
-
->This phase of research builds on two previous studies designed to build a body of firsthand evidence on the experiences of gig workers in Seattle. The first study was a collaboration between the UW iSchool’s Critical Platform Studies Group and the City of Seattle’s Office of Labor Standards (OLS), which took place in Summer and Fall of 2019. The [goals of the researchers](https://docs.google.com/document/d/17Bi5Ltd4lPR9e9fqMzUxz5jaVXgthMIPfTrBooBL744/edit) were to (i) characterize the fairness, safety, and transparency of gig work platforms by talking to workers, and (ii) to establish the policy implications of these findings. Data collected from the intake survey, questionnaire, and focus groups from this study provide a baseline for Seattle gig workers’ routine experiences on the job (including in-app logistics, wage structure, earnings), and perceptions of policy interventions/legal protections. 
-
->The onset of the Covid-19 pandemic in Seattle provided a unique opportunity to revisit the findings from the previous study done with OLS, and comparatively analyze the experiences and primary concerns of gig workers through a period of heightened socioeconomic precarity ([see this application](https://github.com/BITS-Research/GigPlatRevisit/blob/9f34ea15a4046c66ae460d61d4f816eb1e08da11/COVID-19-Rapid-Response-Application_Template_040520.docx)). This second phase of research took place in Summer 2020, with the goal of measuring the immediate impact of Covid-19 on Seattle gig workers’ working conditions and well-being, as well as changes in their perceptions of gig work, with particular attention to opinions about legal protections. Participants from the Fall 2019 focus groups were re-recruited via email, and a group of new participants were recruited through a Craigslist post. The research team conducted individual interviews over Zoom, and revisited questions regarding job logistics (eg. earnings, expenses, paid benefits), and perceived pros/cons of gig work. 
-
->In this third phase of research, we aim to build on the previous two iterations to contextualize the impact of the Covid-19 pandemic and two temporary city-wide ordinances (for wage increases and paid sick/safe time) on Seattle gig workers’ experiences and attitudes. Data collected in this study will extend our ability to compare "gig-working conditions" prior to and through the pandemic, and strengthen advocacy around legal protections. We will conduct follow-up interviews with participants from the Summer 2020 study to gather anecdotal evidence on changes in gig workers’ routine experiences, the effectiveness of the temporary ordinances, and subsequent changes in attitudes about gig work and legal protections.
-
+> The overarching goal of this study is to understand the experiences of gig workers in Seattle and the effectiveness of policy protections. The longitudinal design (re-recruting from the same cohort for each phase) provides an extended perspective on the constant shifts of platform design- which can be difficult to capture given workforce churn. Likewise, our local focus allows us to examine the vast, growing, globalized networks of platform labor through a specific context.
+>
+>The study began with a collaboration between the UW iSchool’s Critical Platform Studies Group and the City of Seattle’s Office of Labor Standards (OLS), which took place in Summer and Fall of 2019. The [goals of the researchers](https://docs.google.com/document/d/17Bi5Ltd4lPR9e9fqMzUxz5jaVXgthMIPfTrBooBL744/edit) were to (i) characterize the fairness, safety, and transparency of gig work platforms by talking to workers, and (ii) to establish the policy implications of these findings. Data collected from the intake survey, questionnaire, and focus groups from this study provide a baseline for Seattle gig workers’ routine experiences on the job (including in-app logistics, wage structure, earnings), and perceptions of policy interventions/legal protections.
+>
+>The onset of the Covid-19 pandemic in Seattle provided a unique opportunity to revisit the findings from the previous study done with OLS, and comparatively analyze the experiences and primary concerns of gig workers through a period of heightened socioeconomic precarity ([see this application](https://github.com/BITS-Research/GigPlatRevisit/blob/9f34ea15a4046c66ae460d61d4f816eb1e08da11/COVID-19-Rapid-Response-Application_Template_040520.docx)). This second phase of research took place in Summer 2020, with the goal of measuring the immediate impact of Covid-19 on Seattle gig workers’ working conditions and well-being, as well as changes in their perceptions of gig work, with particular attention to opinions about legal protections. Participants from the Fall 2019 focus groups were re-recruited via email, and a group of new participants were recruited through a Craigslist post. The research team conducted individual interviews over Zoom, and revisited questions regarding job logistics (eg. earnings, expenses, paid benefits), and perceived pros/cons of gig work.
+>
+>With the third phase of research, we built on the previous two iterations to contextualize the impact of the Covid-19 pandemic and two temporary city-wide ordinances (for wage increases and paid sick/safe time) on Seattle gig workers’ experiences and attitudes. Data collected in this study extend our ability to compare "gig-working conditions" prior to and through the pandemic, and understand the role of legal protections. We conducted follow-up interviews with participants from the Summer 2020 and 2019 cohorts to gather  evidence on changes in gig workers’ routine experiences, the effectiveness of the temporary ordinances, and subsequent changes in attitudes about gig work and legal protections.
+>
+> 
 
 **Study Background**: The description should also include 2-5 paragraphs about the subjects - who makes up the participants, what kinds of tasks do they do, what are characteristics demographically of potential participants, etc 
 > UPDATE
@@ -74,9 +74,14 @@ If building upon previous gig work studies, create a very short profile of each 
 **Plan for Analysis**: In short, how will the study data be analyzed and what are the plans for integration with other studies? Most studies should be designed so that they are coherent as a standalone case. Between case comparisons can be describe in later revisions to the protocol if they are not immediately clear. 
 
 **Data Management**: Record what data will be stored where, by whom, and who should have access. For most documentation the Github repository for the case will be the most convenient option for all research team members. For data that contain personally identifiable information there should be an encrypted option (e.g. our research team's Dropbox). A link for shared access should be added to the github repository (or shared via email with team members). 
-> -- Non-sensitive materials (research protocol, recruitment materials, interview guides, memos) are centralized in the Github repository via links to Google docs [set to closed access between researchers]
-
+> -- Non-sensitive materials (research protocol, recruitment materials, interview guides, memos) are centralized in the Github repository via links to Google docs
+>
 > -- Sensitive materials (intake survey with participant contact info, interview recordings/transcripts) are stored in the team [Dropbox](https://www.dropbox.com/home/GigPlatRevisit)
 
 
 **Schedule of completion**: The section should record a date to begin and end data collection, analysis, and writing up of results. It is important to try to establish a loose timeline so different team members can track progress and plan when they might propose or start a new case. Please try to note external events that might drive analysis (e.g. a deadline for a special issue of a journal). Ideally the schedule of completion can be translated into issues / milestones that are linked to the github repository, but that can happen as the case is up and running.  
+
+- January/February 2022 - Planning sampling, recruitment, updating protocol and questionnaires
+- Mid-February 2022 - Recruitment
+- Late February - early March - Data Collection
+-

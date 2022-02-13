@@ -50,6 +50,23 @@ Each new study that contributes to ongoing research of this population should cr
 
 
 **Sample Design and Procedures**: Who constitutes the study population, or unit of observation (if there are any factors that disqualify someone from participating what are they and why)? What is the intended sample size and the rationale for the sample size calculation? How will respondents be located, recruited and selected?
+> We are recruiting two cohorts in this phase [cohort names TBD]:
+>
+> "Revisit cohort": Participants from Summer 2021 interviews will be contacted for follow-up interviews via email. We will include an update on the current iteration of the project and a link to a new intake survey. Individuals who do not wish to participate can decline to respond. If response rate < 50% after a week, we will send a follow-up email.
+> - Q: Particpants must have worked on a gig work platform in the past 6 months- if they have quit gig work, would it be worthwhile to ask in the survey or via short check-ins
+
+>
+>"New cohort": We will also recruit a cohort of particpants with less than 1 year of platform work experience. To be included in the study, participants must have earned money from Amazon Flex, Instacart, or Doordash in the past 12 months, and worked within Seattle limits. Individuals who were employed within that time frame, but not at present are [Q: still eligible], as are individuals who are not city residents.
+>
+>We are not actively recruting new ridehail drivers (Uber, Lyft) for this study- we will be conducting interviews with drivers through our work with the [Drivers Resolution Center](https://github.com/BITS-Research/DRC/wiki).
+Incoming GigPlat participants who work in ridehail (Uber, Lyft) will be eligible as long as they spend [the majority] of their working time on these three delivery platforms.
+>- Uber Eats?
+>
+>Participants will be recruited through subreddits [specifics TBD], Seattle-area Craigslist, and local commmunity-based organizations (Casa Latina, One America, Somali CS? and others TBD -- we will contact Seattle's Office of Labor Standards for potential organizations.
+>
+>- OLS referrals / WorkingWA?
+>- target breakdown of gender/race?
+
 
 
 

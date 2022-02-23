@@ -1,4 +1,5 @@
 * [Meeting notes](https://docs.google.com/document/d/17sgW-zULuTiIOY3q2qo7JojF_EIU0iCwNsNyBOB3Too/edit) (Sebastian, Nic, Lindsey)
+    * [Transcript cleaning](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0)
 
 * Interview guide
     * [draft 01.26](https://docs.google.com/document/d/1n4B1EAHh-Pf1_YpT9RfLggJ_GQ-sgiiydmwbzwHzJsI/edit)

@@ -5,7 +5,7 @@
 
 * Lindsey's [memo](https://docs.google.com/document/d/1z4G5RSYzFRcGdzc72uLVdKNP7-htfadRn9ZSXseV0Z4/edit#)
 
-### Recruitment ###
+### Recruitment ### 
 
 * [Intake survey - re-recruit cohort](https://docs.google.com/forms/d/1ufXSX8qGo79LdFBPkKfxRcKHLzdqmA7btNMm2stxf8A/edit)
 * [Intake survey - revisit cohort](https://docs.google.com/forms/d/1ldw4wGmfmy2R52Kfp6M134pXnBxbgJ46gkZYdX3Rmtk/edit)

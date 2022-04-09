@@ -7,8 +7,7 @@
 
 ### Recruitment ### 
 
-* [Intake survey - re-recruit cohort](https://docs.google.com/forms/d/1ufXSX8qGo79LdFBPkKfxRcKHLzdqmA7btNMm2stxf8A/edit)
-* [Intake survey - new cohort](https://docs.google.com/forms/d/1ldw4wGmfmy2R52Kfp6M134pXnBxbgJ46gkZYdX3Rmtk/edit)
+*
 
 ### Interviews ###
 

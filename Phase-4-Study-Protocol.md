@@ -3,9 +3,9 @@
 This is a protocol template for collecting, analyzing, and reporting results from a longitudinal study of gigwork precarity in Seattle WA. 
 
 There have been three previous studies that have collected human participant data:
-- DoL Sponsored Focus Groups
-- Summer 2020 interviews
-- Summer 2021 interviews -> [[Revisit Study Protocol]]
+- Wave 1 - DoL Sponsored Focus Groups
+- Wave 2 - Summer 2020 interviews
+- Wave 3 - Summer 2021 interviews -> [[Revisit Study Protocol]]
 
 Each new study that contributes to ongoing research of this population should create a protocol in advance of collecting any data.
 
@@ -24,9 +24,10 @@ Each new study that contributes to ongoing research of this population should cr
 >
 >The onset of the Covid-19 pandemic in Seattle provided a unique opportunity to revisit the findings from the previous study done with OLS, and comparatively analyze the experiences and primary concerns of gig workers through a period of heightened socioeconomic precarity ([see this application](https://github.com/BITS-Research/GigPlatRevisit/blob/9f34ea15a4046c66ae460d61d4f816eb1e08da11/COVID-19-Rapid-Response-Application_Template_040520.docx)). This second phase of research took place in Summer 2020, with the goal of measuring the immediate impact of Covid-19 on Seattle gig workers’ working conditions and well-being, as well as changes in their perceptions of gig work, with particular attention to opinions about legal protections. Participants from the Fall 2019 focus groups were re-recruited via email, and a group of new participants were recruited through a Craigslist post. The research team conducted individual interviews over Zoom, and revisited questions regarding job logistics (eg. earnings, expenses, paid benefits), and perceived pros/cons of gig work.
 >
->With the third phase of research, we built on the previous two iterations to contextualize the impact of the Covid-19 pandemic and two temporary city-wide ordinances (for wage increases and paid sick/safe time) on Seattle gig workers’ experiences and attitudes. Data collected in this study extend our ability to compare "gig-working conditions" prior to and through the pandemic, and understand the role of legal protections. We conducted follow-up interviews with participants from the Summer 2020 and 2019 cohorts to gather  evidence on changes in gig workers’ routine experiences, the effectiveness of the temporary ordinances, and subsequent changes in attitudes about gig work and legal protections.
+>With the third wave of research, we built on the previous two iterations to contextualize the impact of the Covid-19 pandemic and two temporary city-wide ordinances (for wage increases and paid sick/safe time) on Seattle gig workers’ experiences and attitudes. Data collected in this study extend our ability to compare "gig-working conditions" prior to and through the pandemic, and understand the role of legal protections. We conducted follow-up interviews with participants from the Summer 2020 and 2019 cohorts to gather  evidence on changes in gig workers’ routine experiences, the effectiveness of the temporary ordinances, and subsequent changes in attitudes about gig work and legal protections.
 >
-> 
+> Our approach to Wave 4 is informed by 1) findings and emergent themes from the first three waves 2) new events between July 2021 and February 2022. We plan to conduct about 100 interviews across two cohorts distinguished by platform tenure. We will re-recruit participants from Summer 2021 and recruit a new group of participants who began platform work in the past year. This phase of data collection contributes to our ongoing assessment of Seattle gig workers' experiences and perceptions over time. Recruiting these two cohorts will additionally allow for comparison between cohorts (how platform tenure influences experiences)
+and within cohorts (platforms; time).
 
 **Study Background**: The description should also include 2-5 paragraphs about the subjects - who makes up the participants, what kinds of tasks do they do, what are characteristics demographically of potential participants, etc 
 
@@ -61,21 +62,25 @@ Each new study that contributes to ongoing research of this population should cr
 
 
 **Sample Design and Procedures**: Who constitutes the study population, or unit of observation (if there are any factors that disqualify someone from participating what are they and why)? What is the intended sample size and the rationale for the sample size calculation? How will respondents be located, recruited and selected?
-> We are recruiting two cohorts in this phase [cohort names TBD]:
+> We are recruiting two cohorts in this phase:
 >
-> "Revisit cohort": Participants from Summer 2021 interviews will be contacted for follow-up interviews via email. We will include an update on the current iteration of the project and a link to a new intake survey. Individuals who do not wish to participate can decline to respond. If response rate < 50% after a week, we will send a follow-up email.
+> Wave 3 cohort: Participants from Wave 3 interviews will be contacted for follow-up interviews via email. We will include an update on the current iteration of the project and a link to a new intake survey. Individuals who do not wish to participate can decline to respond. If response rate < 50% after a week, we will send a follow-up email.
 > - Q: Particpants must have worked on a gig work platform in the past 6 months- if they have quit gig work, would it be worthwhile to ask in the survey or via short check-ins
 
 >
->"New cohort": We will also recruit a cohort of particpants with less than 1 year of platform work experience. To be included in the study, participants must have earned money from Amazon Flex, Instacart, or Doordash in the past 12 months, and worked within Seattle limits. Individuals who were employed within that time frame, but not at present are [Q: still eligible], as are individuals who are not city residents.
+> Wave 4 cohort: We will also recruit a new cohort of participants with less than 1 year of platform work experience. To be included in the study, participants must have earned money from grocery and food delivery platforms (incl. Amazon Flex, Instacart, Doordash) in the past 12 months, and worked within Washington state. Individuals who were employed within that time frame, but not at present are still eligible, as are individuals who are not Seattle residents.
 >
 >We are not actively recruting new ridehail drivers (Uber, Lyft) for this study- we will be conducting interviews with drivers through our work with the [Drivers Resolution Center](https://github.com/BITS-Research/DRC/wiki).
 Incoming GigPlat participants who work in ridehail (Uber, Lyft) will be eligible as long as they spend [the majority] of their working time on these three delivery platforms.
->- Uber Eats?
 >
->Participants will be recruited through subreddits [specifics TBD], Seattle-area Craigslist, and local commmunity-based organizations (Casa Latina, One America, Somali CS? and others TBD -- we will contact Seattle's Office of Labor Standards for potential organizations.
 >
->- OLS referrals / WorkingWA?
+>Participants will be recruited using staggering approaches:
+    1. snowball sampling
+    2. through subreddits and Facebook groups - we will research a list of groups, develop a script, and contact forum moderators for permission to post
+    3. outreach to local community-based organizations (Casa Latina, One America, Somali CS? and others TBD [we will contact Seattle's Office of Labor Standards for potential organizations] 
+>We begin the third approach after x assessment of response rate from the second approach.
+>
+>- OLS referrals / WorkingWA? 
 >- target breakdown of gender/race?
 
 

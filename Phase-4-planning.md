@@ -8,6 +8,7 @@
 ### Recruitment ### 
 
 * [Script](https://docs.google.com/document/d/13ZFtaXiaQpGU67v5xEkIr69k22qukWDJRAdOZCwcdbE/edit) for FB/reddit mods
+* [Email scripts](https://docs.google.com/document/d/1qpzSzUIDS9pDWi1YedAjouj4cs7SFlkUtdxLEb0UlGg/edit#)
 
 * Intake surveys - set to private
     * [New cohort](https://docs.google.com/forms/d/1ldw4wGmfmy2R52Kfp6M134pXnBxbgJ46gkZYdX3Rmtk/edit)

@@ -7,8 +7,8 @@
 | [/InstacartShoppers](https://www.reddit.com/r/InstacartShoppers/) | --04-25 | 
 | [/Instacart](https://www.reddit.com/r/instacart/) | --04-25 | 
 | [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | --04-25 | 
-| [/UberEATS](https://www.reddit.com/r/UberEATS/) * | --04-25 | 
-| [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * | --04-25 | 
+| [/UberEATS](https://www.reddit.com/r/UberEATS/) * | | 
+| [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * |  | 
 | [/AmazonFlex](https://www.reddit.com/r/AmazonFlex/) | --04-25 | 
 
 

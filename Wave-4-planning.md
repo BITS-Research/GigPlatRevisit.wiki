@@ -4,6 +4,7 @@
     * [Transcript cleaning](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0)
 
 * Lindsey's [memo](https://docs.google.com/document/d/1z4G5RSYzFRcGdzc72uLVdKNP7-htfadRn9ZSXseV0Z4/edit#)
+* [05.03 memo](https://docs.google.com/document/d/1xvx_mTS7_-dtfbumqXBmowZcKdFi96Vj1pfFyucshr4/edit#) - brainstorming RQs behind new cohort interviews
 
 ### Recruitment ### 
 

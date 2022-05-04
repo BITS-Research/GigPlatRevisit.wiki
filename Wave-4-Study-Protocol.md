@@ -65,8 +65,6 @@ and within cohorts (platforms; time).
 > We are recruiting two cohorts in this phase:
 >
 > Wave 3 cohort: Participants from Wave 3 interviews will be contacted for follow-up interviews via email. We will include an update on the current iteration of the project and a link to a new intake survey. Individuals who do not wish to participate can decline to respond. If response rate < 50% after a week, we will send a follow-up email.
-> - Q: Particpants must have worked on a gig work platform in the past 6 months- if they have quit gig work, would it be worthwhile to ask in the survey or via short check-ins
-
 >
 > Wave 4 cohort: We will also recruit a new cohort of participants with less than 1 year of platform work experience. To be included in the study, participants must have earned money from grocery and food delivery platforms (incl. Amazon Flex, Instacart, Doordash) in the past 12 months, and worked within Washington state. Individuals who were employed within that time frame, but not at present are still eligible, as are individuals who are not Seattle residents.
 >
@@ -79,11 +77,6 @@ Incoming GigPlat participants who work in ridehail (Uber, Lyft) will be eligible
     2. through subreddits and Facebook groups - we will research a list of groups, develop a script, and contact forum moderators for permission to post
     3. outreach to local community-based organizations (Casa Latina, One America, Somali CS? and others TBD [we will contact Seattle's Office of Labor Standards for potential organizations] 
 >We begin the third approach after x assessment of response rate from the second approach.
->
->- OLS referrals / WorkingWA? 
->- target breakdown of gender/race?
-
-
 
 
 **Data Collection Method**: How will data be collected, managed, and in particular where will data be stored. 

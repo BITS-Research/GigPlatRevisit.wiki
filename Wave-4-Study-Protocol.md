@@ -109,5 +109,5 @@ If building upon previous gig work studies, create a very short profile of each 
 
 - January-March 2022 - Planning sampling, recruitment, updating protocol and questionnaires
 - late March - "Revisit" Cohort recruitment
-- April - Data Collection ("Revisit" cohort interviews); New cohort recruitment- see [[Wave 4 Recruitment]]
+- April - Data Collection ("Revisit" cohort interviews); New cohort recruitment (survey open 04.27-05.05)
 - May - Data Collection (New cohort interviews)

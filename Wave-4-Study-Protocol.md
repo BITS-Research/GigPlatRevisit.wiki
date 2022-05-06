@@ -107,7 +107,7 @@ If building upon previous gig work studies, create a very short profile of each 
 
 **Schedule of completion**: The section should record a date to begin and end data collection, analysis, and writing up of results. It is important to try to establish a loose timeline so different team members can track progress and plan when they might propose or start a new case. Please try to note external events that might drive analysis (e.g. a deadline for a special issue of a journal). Ideally the schedule of completion can be translated into issues / milestones that are linked to the github repository, but that can happen as the case is up and running.  
 
-- January/February 2022 - Planning sampling, recruitment, updating protocol and questionnaires
-- Mid-February 2022 - Recruitment
-- Late February - early March - Data Collection
--
+- January-March 2022 - Planning sampling, recruitment, updating protocol and questionnaires
+- late March - "Revisit" Cohort recruitment
+- April - Data Collection ("Revisit" cohort interviews); New cohort recruitment- see [[Wave 4 Recruitment]]
+- May - Data Collection (New cohort interviews)

@@ -1,0 +1,15 @@
+### Materials for cleaning and publishing data from Waves 2 and 3
+
+
+
+**Transcript cleaning**
+* [Transcript cleaning](https://docs.google.com/spreadsheets/d/1_wTFVKb3o0xU2G5Sv4DwHBPatane7g1bMDLUXGMJua8/edit#gid=0) spreadsheet
+* > Instructions
+
+**Documentation**
+* Working [README](https://docs.google.com/document/d/13bWBhhwsoeQqGhuq_6FIaJF7gnWcK3X6CaDZehY-GM0/edit) file
+
+
+**Data paper**
+* Data In Brief [template](https://docs.google.com/document/d/1V76z2xyky52ZY4255Yg_m_AR2sYGFQRq/edit)
+

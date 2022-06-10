@@ -17,9 +17,8 @@
 
 ### Interviews ###
 
-* Interview guide
-    * first draft - [01.26](https://docs.google.com/document/d/1n4B1EAHh-Pf1_YpT9RfLggJ_GQ-sgiiydmwbzwHzJsI/edit)
-    * New cohort - [05.05](https://docs.google.com/document/d/1z0mJa2ulyxfadBiG_-yaqKoKzxxqgeLOt1Cot5ci9T4/edit)
+* Interview guides
+    * **New cohort** - [05.05](https://docs.google.com/document/d/1z0mJa2ulyxfadBiG_-yaqKoKzxxqgeLOt1Cot5ci9T4/edit)
         * prev. drafts - [04.04](https://docs.google.com/document/d/1tyPu72XG_opAHUjlIaYWdCYjXCcoUIEPMOKc-o0oeGU/edit) - [02.28](https://docs.google.com/document/d/1udm148YgkqiMGW5RUGDoeCp1qyM2VNtqYOkqNYneH7E/edit)
-    * Revisit cohort - [02.28](https://docs.google.com/document/d/1Fa3C5Xi7t9RhqIVq3QbArqaPiIllbwbPbiflQCrXYKg/edit)
-
+    * **Revisit cohort** - [02.28](https://docs.google.com/document/d/1Fa3C5Xi7t9RhqIVq3QbArqaPiIllbwbPbiflQCrXYKg/edit)
+        * first draft - [01.26](https://docs.google.com/document/d/1n4B1EAHh-Pf1_YpT9RfLggJ_GQ-sgiiydmwbzwHzJsI/edit)

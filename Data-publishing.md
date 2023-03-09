@@ -14,3 +14,5 @@
 * Data In Brief [template](https://docs.google.com/document/d/1V76z2xyky52ZY4255Yg_m_AR2sYGFQRq/edit)
 * working [draft](https://docs.google.com/document/d/1UUp8ENBLTC_Gk3PRw73EkanMCZilvZF2/edit)
 
+
+**Cleaned and checked transcripts** - [Dropbox folder](https://www.dropbox.com/home/GigPlatRevisit/interviews/CleanedAndChecked)

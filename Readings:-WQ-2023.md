@@ -20,13 +20,14 @@
 - Fiers, F. (2023). Inequality and discrimination in the online labor market: A scoping review. New Media & Society, 14614448221151200. https://doi.org/10.1177/14614448221151200
 - Schou & Boucher (2022). Divided we fall: The breakdown of gig worker solidarity in online communities. https://doi.org/10.1111/ntwe.12260
 - Mosseri, S. (2022). Being watched and being seen: Negotiating visibility in the NYC ride-hail circuit. New Media & Society, 24(3), 600–620. https://doi.org/10.1177/1461444820966752
+- Dalal, S., Chiem, N., Karbassi, N., Liu, Y., & Monroy-Hernández, A. (2023). Understanding Human Intervention in the Platform Economy: A case study of an indie food delivery service.
 
 
 
 **organizing**
 - ~~Maffie, M. D. (2022). The global ‘hot shop’: COVID-19 as a union organising catalyst. Industrial Relations Journal, 53( 3), 207– 219. https://doi.org/10.1111/irj.12367~~
 - Woodcock, J., & Cant, C. (2022). Platform Worker Organising at Deliveroo in the UK: From Wildcat Strikes to Building Power, Journal of Labor and Society, 25(2), 220-236. doi: https://doi.org/10.1163/24714607-bja10050
-- ~~Garrick, J. (2021). How Worker Centers Organize Low-Wage Workers: An Exploration of Targets and Strategies. Labor Studies Journal, 46(2), 134–157. https://doi.org/10.1177/0160449X21989429
+- ~~Garrick, J. (2021). How Worker Centers Organize Low-Wage Workers: An Exploration of Targets and Strategies. Labor Studies Journal, 46(2), 134–157. https://doi.org/10.1177/0160449X21989429~~
 - (maybe) Ruben J. Garcia, Building Worker Collective Action Through Technology, 65 St. Louis U. L.J. (2020). Available at: https://scholarship.law.slu.edu/lj/vol65/iss1/4~~
 - Tandon, U., Khovanskaya, V., Arcilla, E., Hussein, M. H., Zschiesche, P., & Irani, L. (2022). Hostile Ecologies: Navigating the Barriers to Community-Led Innovation.
 

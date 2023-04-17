@@ -9,7 +9,7 @@
 - Modan, G., & Wells, K. J. (2022). Signs at work: New labor relations and structures of feeling in Washington, D.C.’s Covid landscape. Linguistic Landscape. An International Journal, 8(2–3), 281–298. https://doi.org/10.1075/ll.21041.mod
 - Tzur, A. (2019). Uber Über regulation? Regulatory change following the emergence of new technologies in the taxi market. Regulation & Governance, 13(3), 340–361. https://doi.org/10.1111/rego.12170
     - see also for methods / data 
-
+-- The politics of platform capitalism: A case study on the regulation of Uber in New York
 
 **workers/tactics**
 - ~~Chan, N. K. (2022). Algorithmic precarity and metric power: Managing the affective measures and customers in the gig economy. Big Data & Society, 9(2). https://doi.org/10.1177/20539517221133779~~
